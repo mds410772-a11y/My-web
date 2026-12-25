@@ -1,0 +1,6 @@
+{
+  "name": "GOLD AI SIGNAL",
+  "description": "Free mobile-first XAUUSD quantitative signal analysis dashboard with DXY confirmation, multi-timeframe technical engine, backtesting, paper trading, and USD economic news monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
